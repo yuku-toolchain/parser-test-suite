@@ -1,5 +1,13 @@
 # test262 sync history
 
+## 2026-12-11
+
+- [d5e329ebdb3b499c.js](https://github.com/tc39/test262/blob/main/test/built-ins/Iterator/prototype/drop/does-not-get-value-of-dropped-results.js)
+- [be821f75930618b2.js](https://github.com/tc39/test262/blob/main/test/built-ins/RegExp/unicodeSets/character-class-complement-ignorecase.js)
+- [d51292ccbd3c553d.js](https://github.com/tc39/test262/blob/main/test/built-ins/RegExp/unicodeSets/class-string-disjunction-ignorecase.js)
+- [9f10830ee24440d7.js](https://github.com/tc39/test262/blob/main/test/built-ins/RegExp/unicodeSets/property-escape-complement-ignorecase.js)
+- [0d02c5b9732aa701.js](https://github.com/tc39/test262/blob/main/test/built-ins/RegExp/unicodeSets/property-escape-ignorecase-simple-case-folding.js)
+
 ## 2026-12-10
 
 - [4ff5bf68a240c78f.js](https://github.com/tc39/test262/blob/main/test/built-ins/Temporal/PlainDateTime/from/argument-plaindate-limits.js)
