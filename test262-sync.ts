@@ -1,4 +1,5 @@
 import { basename } from "node:path";
+import { classify } from "./classify";
 import { testPath } from "./test-path";
 
 const REPO = "tc39/test262";
@@ -78,6 +79,13 @@ function isModule(yaml: string) {
   return flags.includes("module") || flags.includes("onlyStrict");
 }
 
+// test262 marks every early error as a parse error, so the ones yuku defers to
+// semantic analysis are told apart the way the other syncs do it
+function negativeFolder(code: string, module: boolean) {
+  const c = classify(code, "js", module);
+  return c.folder === "semantic" && c.asModule === module ? "semantic" : "fail";
+}
+
 function parseDays() {
   const idx = Bun.argv.indexOf("--days");
   return idx !== -1 ? parseInt(Bun.argv[idx + 1], 10) || 1 : 1;
@@ -88,6 +96,7 @@ const skipHistory = Bun.argv.includes("--skip-history");
 const { mkdir } = await import("node:fs/promises");
 await mkdir("js/pass", { recursive: true });
 await mkdir("js/fail", { recursive: true });
+await mkdir("js/semantic", { recursive: true });
 
 const days = parseDays();
 console.log(`${LOG_PREFIX} Checking last ${days} day(s)...`);
@@ -131,8 +140,9 @@ for (const [path] of added) {
   try {
     const code = await fetchRaw(path);
     const yaml = extractYaml(code) ?? "";
-    const category = shouldFail(yaml) ? "fail" : "pass";
-    const ext = isModule(yaml) ? ".module.js" : ".js";
+    const module = isModule(yaml);
+    const category = shouldFail(yaml) ? negativeFolder(code, module) : "pass";
+    const ext = module ? ".module.js" : ".js";
     const target = testPath(code, `js/${category}`, ext);
     if (!target) {
       console.log(`${LOG_PREFIX}   skip (already in suite): ${path}`);
