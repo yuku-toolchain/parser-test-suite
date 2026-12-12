@@ -1,5 +1,9 @@
 # test262 sync history
 
+## 2026-12-12
+
+- [fb314f4ff7720a87.js](https://github.com/tc39/test262/blob/main/test/built-ins/Temporal/Duration/prototype/toString/skip-balance.js)
+
 ## 2026-12-11
 
 - [d5e329ebdb3b499c.js](https://github.com/tc39/test262/blob/main/test/built-ins/Iterator/prototype/drop/does-not-get-value-of-dropped-results.js)
