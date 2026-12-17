@@ -1,5 +1,20 @@
 # babel sync history
 
+## 2026-12-17
+
+- [ts/semantic/a1c4aec1af52e972.module.ts](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/typescript/interface/eval-arguments/input.ts)
+- [ts/semantic/6b87d2e8d6b6b90a.module.ts](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/typescript/type-alias/eval-arguments/input.ts)
+- [js/semantic/370d60b3931b7597.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-class-name-let/input.js)
+- [js/semantic/afc22dd0c5ae517c.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-delete/input.js)
+- [js/semantic/0384fa18e1263cc9.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-eval-param/input.js)
+- [js/semantic/a1dbb18511b411fa.module.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-octal/input.js)
+- [js/semantic/f4120f20b3904ff0.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-reserved-word/input.js)
+- [js/fail/1dc10f286bf9fd23.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-restored-after-body-placeholder/input.js)
+- [js/fail/315c6c1fafcf7075.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-restored-before-string-after-body-placeholder/input.js)
+- [js/fail/8c0947f66f6642c1.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-restored-before-token-after-anonymous-body-placeholder/input.js)
+- [js/fail/24d95835ef38a854.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-restored-before-token-after-body-placeholder/input.js)
+- [js/semantic/77cbc78d0286cc85.js](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/placeholders/class/strict-with-in-static-block/input.js)
+
 ## 2026-12-10
 
 - [ts/semantic/6a777b39f8c00f0d.module.ts](https://github.com/babel/babel/blob/main/packages/babel-parser/test/fixtures/typescript/function/await-yield-return-types/input.ts)
