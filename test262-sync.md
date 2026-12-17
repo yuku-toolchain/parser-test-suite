@@ -1,5 +1,11 @@
 # test262 sync history
 
+## 2026-12-17
+
+- [7ea247d8aa0b2232.js](https://github.com/tc39/test262/blob/main/test/built-ins/ArrayBuffer/prototype/slice/zero-length-buffer.js)
+- [cfbb8c1766ee7b87.js](https://github.com/tc39/test262/blob/main/test/built-ins/SharedArrayBuffer/prototype/slice/zero-length-buffer.js)
+- [bd4068157bba5534.module.js](https://github.com/tc39/test262/blob/main/test/language/module-code/top-level-await/import-evaluated-non-root-module.js)
+
 ## 2026-12-16
 
 - [c0ae3a0a06010b8e.js](https://github.com/tc39/test262/blob/main/test/built-ins/Iterator/prototype/drop/next-method-called-with-zero-arguments.js)
