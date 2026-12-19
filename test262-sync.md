@@ -1,5 +1,13 @@
 # test262 sync history
 
+## 2026-12-19
+
+- [6f3591147cc752ba.js](https://github.com/tc39/test262/blob/main/test/intl402/Temporal/PlainDate/from/calendar-invalid-era-case-sensitive.js)
+- [597ac386707228a9.js](https://github.com/tc39/test262/blob/main/test/intl402/Temporal/PlainDateTime/from/calendar-invalid-era-case-sensitive.js)
+- [c9dfbe50b1384d13.js](https://github.com/tc39/test262/blob/main/test/intl402/Temporal/PlainMonthDay/from/calendar-invalid-era-case-sensitive.js)
+- [406939b8a80aa778.js](https://github.com/tc39/test262/blob/main/test/intl402/Temporal/PlainYearMonth/from/calendar-invalid-era-case-sensitive.js)
+- [41dc6d31614f1d1c.js](https://github.com/tc39/test262/blob/main/test/intl402/Temporal/ZonedDateTime/from/calendar-invalid-era-case-sensitive.js)
+
 ## 2026-12-18
 
 - [1cc663307b68976b.js](https://github.com/tc39/test262/blob/main/test/built-ins/Iterator/from/wrap-methods-do-not-pass-arguments.js)
